@@ -2,7 +2,7 @@ yaml_version: 6
 
 project:
   title:        "Comparador de Valores Digitales"
-  author:       "Cristian Alexis"
+  author:       "Oscar pacheco"
   discord:      ""
   description:  "Comparador sin signo de 4 bits con salidas A>B, A==B, A<B y seleccion de numero en hexadecimal"
   language:     "Verilog"
